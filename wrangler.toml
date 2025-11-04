@@ -1,0 +1,20 @@
+# Cloudflare Worker Configuration
+# This file configures your worker deployment
+
+name = "jeswitch-image-generator"
+main = "worker/index.js"
+compatibility_date = "2024-01-01"
+
+# Workers AI binding
+# This gives your worker access to Cloudflare AI models
+[ai]
+binding = "AI"
+
+# Routes (optional - uncomment if you want a custom domain)
+# routes = [
+#   { pattern = "api.yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
+
+# Environment variables for production (optional)
+# [env.production]
+# vars = { ENVIRONMENT = "production" }
